@@ -23,7 +23,7 @@
 <td width="50%" valign="top">
 
 ### 🛡️ [NovaGuard](https://github.com/VIK-DD/NovaGuard)
-Self-hosted Discord bot: 85 slash commands — XP levels, an economy whose items actually do something, voice-hour tracking, music, moderation and automod. It writes its own changelog, and [novaguard.fun](https://novaguard.fun) is generated from that same feed.
+Self-hosted Discord bot: 80+ slash commands — XP levels, an economy whose items actually do something, voice-hour tracking, moderation, automod, tickets and giveaways. It writes its own changelog, and [novaguard.fun](https://novaguard.fun) is generated from that same feed.
 
 <sub>Python · discord.py · SQLite · Cloudflare</sub>
 
