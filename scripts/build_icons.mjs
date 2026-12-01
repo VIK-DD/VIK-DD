@@ -65,3 +65,55 @@ for (const [name, [key, bg]] of Object.entries(ICONS)) {
 }
 writeFileSync(`${OUT}/contact-discord.svg`, pill(si.siDiscord, "Join my Discord", "5865F2", 176));
 console.log("icons written to", OUT);
+
+// ---------------------------------------------------------------------------
+// Tech stack card: icons grouped under captions, one SVG per colour scheme.
+const GROUPS = [
+  ["Languages", ["python", "typescript", "javascript", "swift", "php"]],
+  ["Frontend", ["react", "nextjs", "astro", "vite", "tailwind"]],
+  ["Backend & AI", ["fastapi", "postgresql", "ollama"]],
+  ["Infrastructure", ["raspberrypi", "docker", "cloudflare", "tailscale", "pm2"]],
+];
+const SCHEMES = { dark: "#8b949e", light: "#656d76" };
+const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+
+function iconBody(name, id) {
+  const [key, bg] = ICONS[name];
+  const icon = si[key];
+  const fill = bg ?? icon.hex;
+  const glyph = isLight(fill) ? "#1F2328" : "#FFFFFF";
+  return `<title>${esc(icon.title)}</title>
+    <rect width="48" height="48" rx="13" fill="#${fill}"/>
+    <rect width="48" height="48" rx="13" fill="url(#hl-${id})"/>
+    <rect x=".5" y=".5" width="47" height="47" rx="12.5" fill="none" stroke="#fff" stroke-opacity=".12"/>
+    <g transform="translate(12 12)" fill="${glyph}"><path d="${icon.path}"/></g>`;
+}
+
+function stackCard(muted) {
+  const ICON = 48, GAP = 12, COL_W = 400, ROW_H = 104;
+  const width = COL_W * 2 - 40 + 2, height = ROW_H * 2 - 18;
+  const out = [];
+  let n = 0;
+  GROUPS.forEach(([title, names], g) => {
+    const x0 = (g % 2) * COL_W + 1, y0 = Math.floor(g / 2) * ROW_H;
+    out.push(`<text x="${x0}" y="${y0 + 13}" font-family="${FONT}" font-size="12" font-weight="600" letter-spacing=".6" fill="${muted}">${esc(title.toUpperCase())}</text>`);
+    names.forEach((name, i) => {
+      const id = n++;
+      out.push(`<g transform="translate(${x0 + i * (ICON + GAP)} ${y0 + 26})">
+    <defs><linearGradient id="hl-${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+    ${iconBody(name, id)}
+  </g>`);
+    });
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Tech stack">
+  <title>${esc(`Tech stack: ${GROUPS.map(([t, ns]) => `${t} — ${ns.map((x) => si[ICONS[x][0]].title).join(", ")}`).join("; ")}`)}</title>
+  ${out.join("\n  ")}
+</svg>
+`;
+}
+
+for (const [scheme, muted] of Object.entries(SCHEMES)) {
+  writeFileSync(`assets/stack-${scheme}.svg`, stackCard(muted));
+}
+console.log("stack cards written to assets/");

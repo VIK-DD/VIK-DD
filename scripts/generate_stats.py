@@ -110,7 +110,7 @@ def build_svg(theme, total, current, longest, active, langs):
         f'viewBox="0 0 {width} {height}" role="img" aria-label="GitHub stats for {USERNAME}">',
         f"<title>GitHub stats for {USERNAME}</title>",
         f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14" '
-        f'fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        f'fill="none" stroke="{t["border"]}"/>',
     ]
 
     def day_word(n):

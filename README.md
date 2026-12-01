@@ -76,30 +76,10 @@ A lightweight native macOS menu bar app for real-time AirPods Pro battery monito
 
 ## 🛠️ Tech stack
 
-<p>
-<img src="assets/icons/python.svg" width="44" alt="Python" title="Python">
-<img src="assets/icons/typescript.svg" width="44" alt="TypeScript" title="TypeScript">
-<img src="assets/icons/javascript.svg" width="44" alt="JavaScript" title="JavaScript">
-<img src="assets/icons/swift.svg" width="44" alt="Swift" title="Swift">
-<img src="assets/icons/php.svg" width="44" alt="PHP" title="PHP">
-&nbsp;&nbsp;
-<img src="assets/icons/react.svg" width="44" alt="React" title="React">
-<img src="assets/icons/nextjs.svg" width="44" alt="Next.js" title="Next.js">
-<img src="assets/icons/astro.svg" width="44" alt="Astro" title="Astro">
-<img src="assets/icons/vite.svg" width="44" alt="Vite" title="Vite">
-<img src="assets/icons/tailwind.svg" width="44" alt="Tailwind CSS" title="Tailwind CSS">
-</p>
-<p>
-<img src="assets/icons/fastapi.svg" width="44" alt="FastAPI" title="FastAPI">
-<img src="assets/icons/postgresql.svg" width="44" alt="PostgreSQL" title="PostgreSQL / PL/pgSQL">
-<img src="assets/icons/ollama.svg" width="44" alt="Ollama" title="Ollama — local LLMs">
-&nbsp;&nbsp;
-<img src="assets/icons/raspberrypi.svg" width="44" alt="Raspberry Pi" title="Raspberry Pi">
-<img src="assets/icons/docker.svg" width="44" alt="Docker" title="Docker">
-<img src="assets/icons/cloudflare.svg" width="44" alt="Cloudflare Workers" title="Cloudflare Workers">
-<img src="assets/icons/tailscale.svg" width="44" alt="Tailscale" title="Tailscale">
-<img src="assets/icons/pm2.svg" width="44" alt="PM2" title="PM2 — keeps the bots alive">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VIK-DD/VIK-DD/main/assets/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/VIK-DD/VIK-DD/main/assets/stack-light.svg" width="762" alt="Tech stack — Languages: Python, TypeScript, JavaScript, Swift, PHP · Frontend: React, Next.js, Astro, Vite, Tailwind CSS · Backend & AI: FastAPI, PostgreSQL, Ollama · Infrastructure: Raspberry Pi, Docker, Cloudflare, Tailscale, PM2">
+</picture>
 
 ## 👯 Let's build together
 
