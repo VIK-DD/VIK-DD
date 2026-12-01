@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210" role="img" aria-label="GitHub stats for VIK-DD">
 <title>GitHub stats for VIK-DD</title>
-<rect x=".5" y=".5" width="799" height="209" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x=".5" y=".5" width="799" height="209" rx="14" fill="none" stroke="#30363d"/>
 <text x="32" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Contributions</text>
 <text x="32" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#e6edf3">669</text>
 <text x="32" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">in the last year</text>
