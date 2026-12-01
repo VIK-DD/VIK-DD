@@ -12,11 +12,9 @@ const ICONS = {
   swift: ["siSwift"], php: ["siPhp"], postgresql: ["siPostgresql"],
   react: ["siReact", "20232A"], nextjs: ["siNextdotjs", "111111"], astro: ["siAstro"],
   vite: ["siVite"], tailwind: ["siTailwindcss"], fastapi: ["siFastapi"],
-  sqlite: ["siSqlite"], prisma: ["siPrisma"], nodejs: ["siNodedotjs"],
-  electron: ["siElectron"], dotnet: ["siDotnet"], ollama: ["siOllama", "111111"],
+  ollama: ["siOllama", "111111"],
   raspberrypi: ["siRaspberrypi"], cloudflare: ["siCloudflare"], docker: ["siDocker"],
-  tailscale: ["siTailscale"], pm2: ["siPm2"], linux: ["siLinux", "1F2328"],
-  githubactions: ["siGithubactions"], discord: ["siDiscord"], gmail: ["siGmail"],
+  tailscale: ["siTailscale"], pm2: ["siPm2"],
 };
 
 // Perceived luminance, to pick a white or dark glyph.
@@ -66,5 +64,5 @@ for (const [name, [key, bg]] of Object.entries(ICONS)) {
   writeFileSync(`${OUT}/${name}.svg`, appIcon(icon, bg ?? icon.hex));
 }
 writeFileSync(`${OUT}/contact-discord.svg`, pill(si.siDiscord, "Join my Discord", "5865F2", 176));
-writeFileSync(`${OUT}/contact-gmail.svg`, pill(si.siGmail, "Email me", "EA4335", 128));
+writeFileSync(`${OUT}/contact-gmail.svg`, pill(si.siGmail, "breabinvictor2@gmail.com", "EA4335", 252));
 console.log("icons written to", OUT);

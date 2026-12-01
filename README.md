@@ -10,9 +10,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;AI+%2B+Web+enthusiast+%F0%9F%A4%96;Raspberry+Pi+home+lab+operator+%F0%9F%AB%90;Building+things+that+actually+work+%E2%9C%85)](https://git.io/typing-svg)
 
 <a href="https://discord.gg/CbDy3GyhWm"><img src="assets/icons/contact-discord.svg" height="40" alt="Join my Discord"></a>&nbsp;&nbsp;
-<a href="mailto:breabinvictor2@gmail.com"><img src="assets/icons/contact-gmail.svg" height="40" alt="Email me"></a>
-
-<sub>📍 Chișinău, Moldova &nbsp;·&nbsp; ☕ turning caffeine into code &nbsp;·&nbsp; 🍓 proud Pi Zero abuser</sub>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=breabinvictor2@gmail.com"><img src="assets/icons/contact-gmail.svg" height="40" alt="breabinvictor2@gmail.com"></a>
 
 </div>
 
@@ -85,7 +83,6 @@ A lightweight native macOS menu bar app for real-time AirPods Pro battery monito
 <img src="assets/icons/javascript.svg" width="44" alt="JavaScript" title="JavaScript">
 <img src="assets/icons/swift.svg" width="44" alt="Swift" title="Swift">
 <img src="assets/icons/php.svg" width="44" alt="PHP" title="PHP">
-<img src="assets/icons/postgresql.svg" width="44" alt="PostgreSQL" title="PostgreSQL / PL/pgSQL">
 &nbsp;&nbsp;
 <img src="assets/icons/react.svg" width="44" alt="React" title="React">
 <img src="assets/icons/nextjs.svg" width="44" alt="Next.js" title="Next.js">
@@ -95,19 +92,14 @@ A lightweight native macOS menu bar app for real-time AirPods Pro battery monito
 </p>
 <p>
 <img src="assets/icons/fastapi.svg" width="44" alt="FastAPI" title="FastAPI">
-<img src="assets/icons/nodejs.svg" width="44" alt="Node.js" title="Node.js">
-<img src="assets/icons/sqlite.svg" width="44" alt="SQLite" title="SQLite">
-<img src="assets/icons/prisma.svg" width="44" alt="Prisma" title="Prisma">
-<img src="assets/icons/electron.svg" width="44" alt="Electron" title="Electron">
+<img src="assets/icons/postgresql.svg" width="44" alt="PostgreSQL" title="PostgreSQL / PL/pgSQL">
 <img src="assets/icons/ollama.svg" width="44" alt="Ollama" title="Ollama — local LLMs">
 &nbsp;&nbsp;
 <img src="assets/icons/raspberrypi.svg" width="44" alt="Raspberry Pi" title="Raspberry Pi">
-<img src="assets/icons/linux.svg" width="44" alt="Linux" title="Linux">
 <img src="assets/icons/docker.svg" width="44" alt="Docker" title="Docker">
 <img src="assets/icons/cloudflare.svg" width="44" alt="Cloudflare Workers" title="Cloudflare Workers">
 <img src="assets/icons/tailscale.svg" width="44" alt="Tailscale" title="Tailscale">
-<img src="assets/icons/pm2.svg" width="44" alt="PM2" title="PM2">
-<img src="assets/icons/githubactions.svg" width="44" alt="GitHub Actions" title="GitHub Actions">
+<img src="assets/icons/pm2.svg" width="44" alt="PM2" title="PM2 — keeps the bots alive">
 </p>
 
 ## 👯 Let's build together
@@ -158,16 +150,21 @@ I run a Raspberry Pi Zero 2W as a 24/7 home server, accessible from anywhere via
 
 </details>
 
-## 📊 Activity
+## 📊 Stats
 
 <div align="center">
 
-![Activity Graph](https://raw.githubusercontent.com/VIK-DD/VIK-DD/main/activity-graph.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VIK-DD/VIK-DD/main/assets/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/VIK-DD/VIK-DD/main/assets/stats-light.svg" width="800" alt="Contributions, streaks and top languages">
+</picture>
 
 <br>
 
 ![Quote](https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=4000&pause=2000&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Code+is+like+humor.+When+you+have+to+explain+it%2C+it%E2%80%99s+bad.;First%2C+solve+the+problem.+Then%2C+write+the+code.;It+works+on+my+machine.+%E2%80%94+every+developer%2C+ever.;Any+fool+can+write+code+a+computer+understands.;Talk+is+cheap.+Show+me+the+code.+%E2%80%94+Linus+Torvalds)
 
-<sub>*Built in Moldova 🇲🇩 · Powered by caffeine and local LLMs*</sub>
+<br>
+
+<b>Calm, capable and yours</b> · Made in Moldova 🇲🇩
 
 </div>

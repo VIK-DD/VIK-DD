@@ -1,4 +1,4 @@
-name: Update activity graph
+name: Update stats card
 
 on:
   schedule:
@@ -6,14 +6,15 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore:
-      - "activity-graph.svg"
+    paths:
+      - "scripts/generate_stats.py"
+      - ".github/workflows/update-stats.yml"
 
 permissions:
   contents: write
 
 jobs:
-  update-graph:
+  update-stats:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -22,15 +23,15 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate graph
+      - name: Generate stats card
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_graph.py
+        run: python scripts/generate_stats.py
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add activity-graph.svg
-          git diff --cached --quiet || git commit -m "chore: update activity graph"
+          git add assets/stats-dark.svg assets/stats-light.svg
+          git diff --cached --quiet || git commit -m "chore: update stats card"
           git push
