@@ -9,8 +9,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%9A%80;AI+%2B+Web+enthusiast+%F0%9F%A4%96;Raspberry+Pi+home+lab+operator+%F0%9F%AB%90;Building+things+that+actually+work+%E2%9C%85)](https://git.io/typing-svg)
 
-<a href="https://discord.gg/CbDy3GyhWm"><img src="assets/icons/contact-discord.svg" height="40" alt="Join my Discord"></a>&nbsp;&nbsp;
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=breabinvictor2@gmail.com"><img src="assets/icons/contact-gmail.svg" height="40" alt="breabinvictor2@gmail.com"></a>
+<a href="https://discord.gg/CbDy3GyhWm"><img src="assets/icons/contact-discord.svg" height="40" alt="Join my Discord"></a>
 
 </div>
 

@@ -64,5 +64,4 @@ for (const [name, [key, bg]] of Object.entries(ICONS)) {
   writeFileSync(`${OUT}/${name}.svg`, appIcon(icon, bg ?? icon.hex));
 }
 writeFileSync(`${OUT}/contact-discord.svg`, pill(si.siDiscord, "Join my Discord", "5865F2", 176));
-writeFileSync(`${OUT}/contact-gmail.svg`, pill(si.siGmail, "breabinvictor2@gmail.com", "EA4335", 252));
 console.log("icons written to", OUT);
