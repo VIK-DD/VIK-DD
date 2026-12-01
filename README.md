@@ -112,7 +112,6 @@ A lightweight native macOS menu bar app for real-time AirPods Pro battery monito
 <summary><b>🤝 Looking for help with</b></summary>
 <br>
 
-- Real-time audio over Discord — keeping voice clean when the host has noisy neighbours and CPU steal is doing the damage
 - Running things properly on small hardware: a Pi Zero and a shared VPS, with backups that survive losing the box
 - Keeping a bot and its public site telling the same story from one source of truth, without hand-editing either
 
